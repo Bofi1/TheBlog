@@ -1,0 +1,220 @@
+[
+  {
+    "id": 8,
+    "itemNumber": 1,
+    "richText": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"La verdadera fuerza no está en derrotar a los demás, sino en vencer el odio que llevamos dentro.\"",
+            "italic": true
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Lejos de ser solo una historia de vikingos y batallas, "
+          },
+          {
+            "type": "text",
+            "text": "Vinland Saga",
+            "italic": true,
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " es una profunda reflexión sobre la violencia, la venganza y el peso de nuestras decisiones. A través de sus personajes, plantea una pregunta tan incómoda como necesaria: ¿es posible romper el ciclo del odio o estamos condenados a repetirlo? Es una obra que nos recuerda que el mayor acto de valentía no siempre consiste en empuñar una espada, sino en decidir no hacerlo."
+          }
+        ]
+      }
+    ],
+    "reverse": false,
+    "title": "Vinland Saga",
+    "image": {
+      "id": 21,
+      "documentId": "wh8bv2jkyxkclrdxkdz0qtyz",
+      "name": "thorfinn.png",
+      "alternativeText": null,
+      "caption": null,
+      "focalPoint": null,
+      "width": 1672,
+      "height": 941,
+      "formats": {
+        "thumbnail": {
+          "name": "thumbnail_thorfinn.png",
+          "hash": "thumbnail_thorfinn_79864e55ef",
+          "ext": ".png",
+          "mime": "image/png",
+          "path": null,
+          "width": 245,
+          "height": 138,
+          "size": 69.36,
+          "sizeInBytes": 69365,
+          "url": "/uploads/thumbnail_thorfinn_79864e55ef.png"
+        },
+        "small": {
+          "name": "small_thorfinn.png",
+          "hash": "small_thorfinn_79864e55ef",
+          "ext": ".png",
+          "mime": "image/png",
+          "path": null,
+          "width": 500,
+          "height": 281,
+          "size": 244.84,
+          "sizeInBytes": 244835,
+          "url": "/uploads/small_thorfinn_79864e55ef.png"
+        },
+        "medium": {
+          "name": "medium_thorfinn.png",
+          "hash": "medium_thorfinn_79864e55ef",
+          "ext": ".png",
+          "mime": "image/png",
+          "path": null,
+          "width": 750,
+          "height": 422,
+          "size": 516.57,
+          "sizeInBytes": 516566,
+          "url": "/uploads/medium_thorfinn_79864e55ef.png"
+        },
+        "large": {
+          "name": "large_thorfinn.png",
+          "hash": "large_thorfinn_79864e55ef",
+          "ext": ".png",
+          "mime": "image/png",
+          "path": null,
+          "width": 1000,
+          "height": 563,
+          "size": 892.25,
+          "sizeInBytes": 892249,
+          "url": "/uploads/large_thorfinn_79864e55ef.png"
+        }
+      },
+      "hash": "thorfinn_79864e55ef",
+      "ext": ".png",
+      "mime": "image/png",
+      "size": 611.95,
+      "url": "/uploads/thorfinn_79864e55ef.png",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-07-26T19:26:22.560Z",
+      "updatedAt": "2026-07-26T19:26:22.560Z",
+      "publishedAt": "2026-07-26T19:26:22.564Z"
+    },
+    "__component": "list-item.list-item"
+  },
+  {
+    "id": 9,
+    "itemNumber": 2,
+    "richText": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"El verdadero enemigo no siempre es quien está frente a nosotros.\"",
+            "italic": true
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Detrás de sus impresionantes escenas de acción, "
+          },
+          {
+            "type": "text",
+            "text": "Attack on Titan",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " es una historia que invita a cuestionar nuestros prejuicios, las versiones que damos por ciertas y la facilidad con la que el miedo puede dividir a las personas. Es una obra que demuestra que comprender al otro suele ser mucho más difícil que enfrentarlo."
+          }
+        ]
+      }
+    ],
+    "reverse": false,
+    "title": "Attack on Titan",
+    "image": {
+      "id": 18,
+      "documentId": "hjefxokgh9vjevrynb6s6yd1",
+      "name": "erenfree.jpg",
+      "alternativeText": "erenfree",
+      "caption": null,
+      "focalPoint": null,
+      "width": 1200,
+      "height": 676,
+      "formats": {
+        "thumbnail": {
+          "name": "thumbnail_4554a24e7adf4c1f24f67d73a503f292.jpg",
+          "hash": "thumbnail_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "path": null,
+          "width": 245,
+          "height": 138,
+          "size": 9.86,
+          "sizeInBytes": 9861,
+          "url": "/uploads/thumbnail_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e.jpg"
+        },
+        "small": {
+          "name": "small_4554a24e7adf4c1f24f67d73a503f292.jpg",
+          "hash": "small_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "path": null,
+          "width": 500,
+          "height": 282,
+          "size": 32.03,
+          "sizeInBytes": 32032,
+          "url": "/uploads/small_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e.jpg"
+        },
+        "medium": {
+          "name": "medium_4554a24e7adf4c1f24f67d73a503f292.jpg",
+          "hash": "medium_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "path": null,
+          "width": 750,
+          "height": 423,
+          "size": 60.38,
+          "sizeInBytes": 60383,
+          "url": "/uploads/medium_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e.jpg"
+        },
+        "large": {
+          "name": "large_4554a24e7adf4c1f24f67d73a503f292.jpg",
+          "hash": "large_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "path": null,
+          "width": 1000,
+          "height": 563,
+          "size": 93.24,
+          "sizeInBytes": 93237,
+          "url": "/uploads/large_4554a24e7adf4c1f24f67d73a503f292_89ec150d3e.jpg"
+        }
+      },
+      "hash": "4554a24e7adf4c1f24f67d73a503f292_89ec150d3e",
+      "ext": ".jpg",
+      "mime": "image/jpeg",
+      "size": 114.17,
+      "url": "/uploads/4554a24e7adf4c1f24f67d73a503f292_89ec150d3e.jpg",
+      "previewUrl": null,
+      "provider": "local",
+      "provider_metadata": null,
+      "createdAt": "2026-07-19T20:46:45.657Z",
+      "updatedAt": "2026-07-26T19:42:34.590Z",
+      "publishedAt": "2026-07-19T20:46:45.657Z"
+    },
+    "__component": "list-item.list-item"
+  }
+]

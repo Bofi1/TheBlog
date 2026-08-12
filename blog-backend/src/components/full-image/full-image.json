@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_full_image_full_images",
+  "info": {
+    "displayName": "Full-image",
+    "icon": "landscape"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

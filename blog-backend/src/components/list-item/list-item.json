@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_list_item_list_items",
+  "info": {
+    "displayName": "list-item",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "itemNumber": {
+      "type": "integer",
+      "required": false
+    },
+    "richText": {
+      "type": "blocks"
+    },
+    "reverse": {
+      "type": "boolean",
+      "required": true
+    }
+  },
+  "config": {}
+}
