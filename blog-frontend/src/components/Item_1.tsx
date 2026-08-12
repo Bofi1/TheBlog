@@ -1,4 +1,5 @@
 import { Articles, STRAPI_URL } from "@/types/Post";
+import RichText from "./RichText";
 
 type Props = {
   item: Articles;
@@ -19,37 +20,7 @@ export default function Item_1({ item }: Props) {
         </p>
       </div>
 
-      {item.richText.map((paragraph, index) => (
-        <p
-          key={index}
-          className="text-justify text-black md:text-xl text-[12px]"
-        >
-          <>
-            {paragraph.children.map((child, index) => {
-              if (child.type == "text")
-                if (child.bold) {
-                  return (
-                    <strong key={index} className="font-bold text-black">
-                      {child.text}
-                    </strong>
-                  );
-                }
-              if (child.italic) {
-                return (
-                  <em
-                    key={index}
-                    className="text-[#796B9F] font-bold md:text-xl text-sm"
-                  >
-                    {child.text}
-                  </em>
-                );
-              }
-
-              return child.text;
-            })}
-          </>
-        </p>
-      ))}
+      <RichText paragraphs={item.richText} />
     </div>
   );
 }

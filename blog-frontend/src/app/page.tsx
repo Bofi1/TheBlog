@@ -20,8 +20,6 @@ export default async function Home() {
 
   const { data }: { data: Post[] } = dataResponse;
 
-  data.reverse();
-
   // console.log(data[1]);
 
   console.log(data);
