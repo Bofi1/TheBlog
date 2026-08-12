@@ -1,11 +1,11 @@
-import { Post } from "@/types/Post";
+import { Post, STRAPI_URL } from "@/types/Post";
 
 type postCardProps = {
   post: Post;
 };
 
 export default async function PostCardPreview({ post }: postCardProps) {
-  const imageUrl = `http://localhost:1337${post.coverImage.url}`;
+  const imageUrl = `${STRAPI_URL}${post.coverImage.url}`;
 
   return (
     <article className="h-full  border-gray-300 rounded-xl shadow-xl text-black hover:scale-95 transition-all duration-300 ease-in-out">

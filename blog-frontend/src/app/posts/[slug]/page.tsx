@@ -4,7 +4,7 @@ type Props = {
   }>;
 };
 
-import { Articles } from "@/types/Post";
+import { Articles, STRAPI_URL } from "@/types/Post";
 import ArticleHero from "@/components/ArticleHero";
 import ListItem from "@/components/ListItem";
 import Item_1 from "@/components/Item_1";
@@ -13,7 +13,7 @@ export default async function PostPage({ params }: Props) {
   const { slug } = await params;
 
   const response = await fetch(
-    `http://localhost:1337/api/posts?filters[slug][$eq]=${slug}&populate[coverImage][populate]=*&populate[content][populate]=*`
+    `${STRAPI_URL}/api/posts?filters[slug][$eq]=${slug}&populate[coverImage][populate]=*&populate[content][populate]=*`
   );
 
   const dataResponse = response.json();
@@ -24,13 +24,6 @@ export default async function PostPage({ params }: Props) {
   const postContent = post.content;
 
   console.log(postContent);
-
-  //   console.log(postItem);
-
-  //   console.log(postContent);
-  //   console.log(
-  //     `http://localhost:1337/api/posts?filters[slug][$eq]=${slug}&populate[coverImage][populate]=*&populate[content][populate]=*`
-  //   );
 
   return (
     <div className=" flex flex-col items-center gap-20">

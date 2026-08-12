@@ -1,5 +1,5 @@
 import PostCardPreview from "@/components/PostCardPreview";
-import { Post } from "@/types/Post";
+import { Post, STRAPI_URL } from "@/types/Post";
 import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 
@@ -12,7 +12,7 @@ const montserrat = Montserrat({
 });
 
 export default async function Home() {
-  const response = await fetch("http://localhost:1337/api/posts?populate=*");
+  const response = await fetch(`${STRAPI_URL}/api/posts?populate=*`);
 
   const dataResponse = await response.json();
 
