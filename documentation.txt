@@ -1,0 +1,122 @@
+DOCUMENTACION DE MI PROYECTO DE BLOG PERSONAL
+
+1. creamos la carpeta principal
+2. vamos a levantar el backend con strapi 
+	2.2 creamos una carpeta llamada blog-backend
+	2.3 dentro de esta instalamos strapi de forma local
+
+		bofi@Air-de-Angel-3 my-blog % npx create-strapi-app@latest blog-backend
+
+		Need to install the following packages:
+		create-strapi-app@5.50.0
+		Ok to proceed? (y) y
+
+
+ 		Strapi   v5.50.0 🚀 Let's create your new project
+
+ 
+		To deploy your project, create a new project on the Strapi Cloud dashboard.
+
+		? Please log in or sign up. Skip
+		? Do you want to use the default database (sqlite) ? Yes
+		? Start with an example structure & data? No
+		? Start with Typescript? Yes
+		? Install dependencies with npm? Yes
+		? Initialize a git repository? Yes
+
+		bofi@Air-de-Angel-3 my-blog % cd /Users/bofi/Desktop/my-blog/blog-backend
+
+		bofi@Air-de-Angel-3 blog-backend % npm run dev	
+
+---------
+
+slug -> va ligado al title, digamos title es "mi primer viaje a japon" slug seria "mi-primer-viaje-a-japon
+
+excerpt -> es como el mini resumen en este caso del articulo
+
+collection type -> algo que se va a usar muchas veces (en este caso un post porq se usara varias veces)
+
+single type -> algo que nomas se usara una sola ves (ej. sobre mi, pagina de conectado o lo que nomas usaras unas vez en general)
+
+"Voy a crear un Product." -> NO, DI -> "Voy a diseñar el modelo de datos de un Product."
+hablando de crear un post en collection types
+
+
+---------------------------
+En lugar de decir:
+
+"Voy a hacer una tabla de posts."
+
+O:
+
+"Voy a hacer una página."
+
+Empieza a pensar:
+
+"Voy a modelar la entidad Post."
+
+Porque un Post representa algo del mundo real.
+
+Igual que:
+
+Usuario
+Producto
+Orden
+Comentario
+Autor
+
+Todas esas son entidades.
+---------------------------
+
+
+estructura de datos -> Qué información puede existir.
+datos -> Qué información ya existe.
+
+¿Por qué coverImage es Single Media? porq solo necesitamos una
+¿Por qué slug es UID? porq cada entidad post necesito un identificador unico
+¿Por qué content usa Blocks? porq es mas amigable para el usuario comun que maneja un blog
+¿Por qué limitamos coverImage solo a imágenes? porq si el usuario se equivoca y sube un mp4 o pdf pues se rompera y queremos que sea solo imagen
+
+
+-----
+
+Cuando escribas esto en Next.js:
+
+const response = await fetch(...)
+
+response
+
+❌ No es el JSON.
+
+Es la respuesta HTTP.
+
+Después haces:
+
+const data = await response.json();
+
+Ahí sí obtienes el JSON.
+
+
+fetch()
+
+↓
+
+Servidor responde
+
+↓
+
+HTTP Response
+
+↓
+
+response.json()
+
+↓
+
+Objeto JavaScript
+
+---------
+
+localhost -> es mi computadora
+
+destructuracion -> const {data} = response.json, lo que hace esto es que se ahorra tener que declarar parametros de un objeto, osea lo que hizo ahi fue buscar el parametro data y ese mismo convertirlo ahi mismo en una variable
