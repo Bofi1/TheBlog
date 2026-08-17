@@ -23,13 +23,11 @@ export default async function PostPage({ params }: Props) {
   const post = data[0];
   const postContent = post.content;
 
-  console.log(postContent);
-
   return (
     <div className=" flex flex-col items-center gap-20">
       <ArticleHero post={post} />
 
-      <div className="grid gap-40">
+      <div className="grid md:gap-40 gap-10">
         {postContent.map((item: Articles) => {
           switch (item.__component) {
             case "list-item.list-item":

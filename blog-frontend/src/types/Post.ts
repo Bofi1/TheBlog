@@ -5,7 +5,7 @@ export type Post = {
   title: string;
   excerpt: string;
   slug: string;
-  content: any[];
+  content: Articles[];
   coverImage: {
     url: string;
     formats: {
@@ -33,13 +33,11 @@ export type Articles = {
   };
   richText: {
     type: string;
-    children: [
-      {
-        type: string;
-        text: string;
-        bold: boolean;
-        italic: boolean;
-      }
-    ];
+    children: {
+      type: string;
+      text: string;
+      bold?: boolean;
+      italic?: boolean;
+    }[];
   }[];
 };

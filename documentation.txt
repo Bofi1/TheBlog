@@ -102,7 +102,7 @@ fetch()
 ↓
 
 Servidor responde
-
+“@@@
 ↓
 
 HTTP Response

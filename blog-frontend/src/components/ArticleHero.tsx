@@ -25,7 +25,7 @@ export default function ArticleHero({ post }: Props) {
   return (
     <div className="w-full ">
       <img
-        className="w-full max-h-[500px] object-cover object-top lg:rounded-xl"
+        className="w-full min-h-[210px] max-h-[500px] object-cover object-top lg:rounded-xl"
         src={`${STRAPI_URL}${post.coverImage.url}`}
         alt=""
       />

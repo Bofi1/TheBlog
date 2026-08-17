@@ -12,7 +12,7 @@ export default function RichText({ paragraphs }: Props) {
     >
       <>
         {paragraph.children.map((child, index) => {
-          if (child.type == "text")
+          if (child.type == "text") {
             if (child.bold) {
               return (
                 <strong key={index} className="font-bold text-black">
@@ -20,15 +20,17 @@ export default function RichText({ paragraphs }: Props) {
                 </strong>
               );
             }
-          if (child.italic) {
-            return (
-              <em
-                key={index}
-                className="text-[#796B9F] font-bold md:text-xl text-sm"
-              >
-                {child.text}
-              </em>
-            );
+
+            if (child.italic) {
+              return (
+                <em
+                  key={index}
+                  className="text-[#796B9F] font-bold md:text-xl text-sm"
+                >
+                  {child.text}
+                </em>
+              );
+            }
           }
 
           return child.text;

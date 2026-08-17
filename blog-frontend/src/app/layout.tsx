@@ -4,9 +4,16 @@ import Footer from "@/components/Footer";
 import { Montserrat } from "next/font/google";
 
 const montserrat = Montserrat({
-  // weight: "400",
   subsets: ["latin"],
 });
+
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "TheBlog",
+  description:
+    "Un blog personal sobre experiencias, viajes, ideas y momentos de mi vida.",
+};
 
 export default function RootLayout({
   children,
@@ -14,10 +21,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="bg-white">
+    <html lang="es" className="bg-white">
       <body className="flex justify-center ">
         <main
-          className={`min-h-full flex flex-col w-full bg-white max-w-[1500px] ${montserrat.className}`}
+          className={`min-h-full flex flex-col w-full bg-white max-w-[1500px] items-center ${montserrat.className}`}
         >
           <Header />
 
